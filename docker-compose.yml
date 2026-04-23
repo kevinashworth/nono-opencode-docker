@@ -1,0 +1,11 @@
+services:
+  nono-opencode-docker:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: nono-opencode-docker
+    volumes:
+      - .:/work
+    working_dir: /work
+    tty: true
+    stdin_open: true
